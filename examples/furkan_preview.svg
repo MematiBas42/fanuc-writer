@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="240.00 140.00 113.60 32.00" width="341" height="96">
+<rect x="-2000" y="-2000" width="5000" height="5000" fill="white"/>
+<g fill="none" stroke="black" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="250.000,162.000 250.000,150.000 259.360,150.000"/>
+<polyline points="250.000,156.000 257.440,156.000"/>
+<polyline points="265.600,150.000 265.600,158.640 267.760,162.000 274.240,162.000 276.400,158.640 276.400,150.000"/>
+<polyline points="282.400,162.000 282.400,150.000 288.640,150.000 292.000,152.160 292.000,154.800 288.640,156.480 282.400,156.480"/>
+<polyline points="288.160,156.480 292.960,162.000"/>
+<polyline points="298.960,150.000 298.960,162.000"/>
+<polyline points="309.040,150.000 298.960,156.720 309.520,162.000"/>
+<polyline points="315.520,162.000 320.920,150.000 326.320,162.000"/>
+<polyline points="317.920,156.960 323.920,156.960"/>
+<polyline points="332.320,162.000 332.320,150.000 343.600,162.000 343.600,150.000"/>
+</g>
+<text x="242.00" y="170.00" font-size="4" fill="gray">Robot path preview</text>
+</svg>

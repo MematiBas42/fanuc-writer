@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fanuc-writer"
+version = "0.1.0"
+description = "Dependency-free tool that turns typed text into a single-stroke robot path and a FANUC .LS program."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Furkan Şahin" }]
+keywords = ["fanuc", "robotics", "robot-programming", "single-stroke-font", "roboguide"]
+
+[project.scripts]
+fanuc-writer = "fanuc_writer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

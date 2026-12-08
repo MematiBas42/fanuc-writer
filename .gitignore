@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+# local output of the CLI, but keep the committed examples
+/*.ls
+/*_preview.svg
+/*_points.csv
